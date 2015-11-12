@@ -17,3 +17,5 @@ FTP en informática, es un protocolo de red para la transferencia de archivos en
 
 
 En un servidor el ancho de banda es muy importante, porque de ello depende la velocidad del tráfico con el servidor.  
+
+Por ello es más conveniente alquilar un servidor externo que no doméstico, porque tienen una infraestructura más importante que permite que esté las 24 horas del día en funcionamiento, con un ancho de banda adecuado a nuestras necesidades, etc.  
