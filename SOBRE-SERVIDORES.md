@@ -21,5 +21,5 @@ En un servidor el ancho de banda es muy importante, porque de ello depende la ve
 Por ello es más conveniente alquilar un servidor externo que no doméstico, porque tienen una infraestructura más importante que permite que esté las 24 horas del día en funcionamiento, con un ancho de banda adecuado a nuestras necesidades, etc.  
 
 El cliente es el navegador y entiende los siguientes lenguajes: html, css, javascript   
-El servidor entiende otro lenguaje de programación php, ruby, python  
+El servidor entiende otros lenguajes de programación php, ruby, python  
 Cuando el cliente hace una consulta al servidor, éste consulta su base de datos para dar respuesta.  
