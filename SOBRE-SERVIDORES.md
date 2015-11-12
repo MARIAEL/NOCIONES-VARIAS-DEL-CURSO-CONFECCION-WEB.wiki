@@ -16,3 +16,4 @@ Un servidor **FTP**
 FTP en informática, es un protocolo de red para la transferencia de archivos entre sistemas conectados a una red TCP, basado en la arquitectura cliente-servidor.  
 
 
+En un servidor el ancho de banda es muy importante, porque de ello depende la velocidad del tráfico con el servidor.  
