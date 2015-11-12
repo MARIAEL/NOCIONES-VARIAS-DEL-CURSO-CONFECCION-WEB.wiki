@@ -23,3 +23,21 @@ Por ello es más conveniente alquilar un servidor externo que no doméstico, por
 El cliente es el navegador y entiende los siguientes lenguajes: html, css, javascript   
 El servidor entiende otros lenguajes de programación php, ruby, python  
 Cuando el cliente hace una consulta al servidor, éste consulta su base de datos para dar respuesta.  
+
+Hay aplicaciones que nos permiten hacer una serie de peticiones al servidor sin usar php:  
+
+*DREAMFACTORY*    
+
+DreamFactory is a free, open source software package that provides a complete REST API for mobile, web, and IoT applications.  
+
+*FIREBASE*  
+
+*DEPLOYD*  
+
+*PARSE*  
+
+*LOOPBACK*  
+
+*METEOR*  
+
+
