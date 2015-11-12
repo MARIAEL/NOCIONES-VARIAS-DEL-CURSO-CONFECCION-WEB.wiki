@@ -41,3 +41,7 @@ DreamFactory is a free, open source software package that provides a complete RE
 *METEOR*  
 
 
+**Qué es un API**  
+
+La interfaz de programación de aplicaciones, abreviada como API1 (del inglés: Application Programming Interface), es el conjunto de subrutinas, funciones y procedimientos (o métodos, en la programación orientada a objetos) que ofrece cierta biblioteca para ser utilizado por otro software como una capa de abstracción.  
+Son usadas generalmente en las bibliotecas de programación.
