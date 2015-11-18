@@ -19,6 +19,20 @@ Entre estas etiquetas pondremos
 	
 **< body >  < / body >**  
 
+De manera abreviada podemos pulsar ! y TAB y nos genera el código básico en html  
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+</head>
+<body>
+	
+</body>
+</html>
+```
 Para crear un comentario en html pulsar estas teclas a la vez    
 
 **Ctrl MAY Ç**  
