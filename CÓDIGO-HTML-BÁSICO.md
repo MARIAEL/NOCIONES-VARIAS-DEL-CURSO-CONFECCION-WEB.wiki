@@ -19,7 +19,7 @@ Entre estas etiquetas pondremos
 	
 **< body >  < / body >**  
 
-De manera abreviada podemos pulsar ! y TAB y nos genera el código básico en html  
+De manera abreviada podemos pulsar ( !  TAB ) y nos genera el código básico en html  
 
 ```html
 <!doctype html>
