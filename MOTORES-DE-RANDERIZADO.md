@@ -19,3 +19,9 @@ Es posible que la lista no esté completa con todos los motores de renderizado e
 * Prince XML – para Prince XML
 * Robin – para The Bat!
 * Tkhtml – para hv3
+
+**Motores de texto:**  
+
+Quizá el navegador de texto más conocido para administradores de sistemas es lynx, el cual tiene su propio motor de renderizado.  
+
+Información general sobre Desarrolladores, tipo de licencia, Quien lidera la aplicación y el lenguaje en el que esta programado.  
