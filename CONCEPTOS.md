@@ -83,3 +83,9 @@ El lenguaje de programación se caracteriza por poseer estos tres elementos:
 variables  
 condiciones  
 repeticiones  
+
+##IP  
+
+##DNS  
+
+
