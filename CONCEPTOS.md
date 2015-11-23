@@ -98,7 +98,12 @@ Las computadoras se conectan entre sí mediante sus respectivas direcciones IP. 
 
 ##PROTOCOLOS DE INTERNET  
 
-**TCP/IP  
+**TCP/IP**  
 TCP/IP es una denominación que permite identificar al grupo de protocolos de red que respaldan a Internet y que hacen posible la transferencia de datos entre redes de ordenadores. En concreto, puede decirse que TCP/IP hace referencia a los dos protocolos más trascendentes de este grupo: el conocido como Protocolo de Control de Transmisión (o TCP) y el llamado Protocolo de Internet (presentado con la sigla IP).  
 
-Lee todo en: Qué significa tcp ip - Definición, Qué es y Concepto http://definicion.de/tcp-ip/#ixzz3sL81quMs
+Lee todo en: Qué significa tcp ip - Definición, Qué es y Concepto http://definicion.de/tcp-ip/#ixzz3sL81quMs  
+
+**PROTOCOLO HTTP**  
+El propósito del protocolo HTTP es permitir la transferencia de archivos (principalmente, en formato HTML). entre un navegador (el cliente) y un servidor web (denominado, entre otros, httpd en equipos UNIX) localizado mediante una cadena de caracteres denominada dirección URL.  
+
+HTTP es un protocolo sin estado, es decir, que no guarda ninguna información sobre conexiones anteriores. El desarrollo de aplicaciones web necesita frecuentemente mantener estado. Para esto se usan las cookies, que es información que un servidor puede almacenar en el sistema cliente. Esto le permite a las aplicaciones web instituir la noción de "sesión", y también permite rastrear usuarios ya que las cookies pueden guardarse en el cliente por tiempo indeterminado.  
