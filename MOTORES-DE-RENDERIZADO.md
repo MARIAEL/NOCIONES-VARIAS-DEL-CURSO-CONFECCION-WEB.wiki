@@ -1,3 +1,11 @@
+Un motor de navegador web (motor de renderizado) o del ingles web browser engine es software que toma contenido marcado (como HTML, XML, archivos de imágenes, etc.) e información de formateo (como CSS, XSL, etc.) y luego muestra el contenido ya formateado en la pantalla. El motor “pinta” en el área de contenido de una ventana, la cual es mostrada en un monitor.  
+
+Los motores de renderizado es lo que usan los navegadores web, clientes de correo electrónico, u otras aplicaciones que deban mostrar contenidos web.  
+
+Por otro lado están los interpretes de javascript o motor de Javascript, que aunque cada motor de navegador suele tener su propio interprete javascript no son realmente lo mismo. Mientras que la función del motor del navegador es renderizar y pintar la parte gráfica de la web, el motor de javascript es el interprete del código y quien ejecuta un script en función de unas instrucciones.  
+
+Todos los navegadores web incluyen necesariamente algún tipo de motor de renderizado.  
+
 ##Listado de Motores de navegador web  
 
 La mayoría de los siguientes motores de renderizado están fundados para navegadores web, pero algunos son para aplicaciones web o sistemas operativos.
