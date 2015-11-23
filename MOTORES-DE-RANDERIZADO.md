@@ -25,3 +25,5 @@ Es posible que la lista no esté completa con todos los motores de renderizado e
 Quizá el navegador de texto más conocido para administradores de sistemas es lynx, el cual tiene su propio motor de renderizado.  
 
 Información general sobre Desarrolladores, tipo de licencia, Quien lidera la aplicación y el lenguaje en el que esta programado.  
+
+![](http://grabilla.com/05b17-98330087-deee-4799-bd41-a47557df3720.png)
