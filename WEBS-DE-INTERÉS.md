@@ -2,4 +2,4 @@
 [GENERADOR DE CSS](http://www.cssmatic.com/)   
 [PALETA DE COLORES KULER](https://color.adobe.com/)  
 [TUTORIALES DE CSS, HTML Y JAVASCRIPT (ENGLISH)](http://www.w3schools.com/)  
-[web de diseño y desarrollo ](http://tympanus.net/codrops/)
+[WEB DE DISEÑO Y DESARROLLO](http://tympanus.net/codrops/)
