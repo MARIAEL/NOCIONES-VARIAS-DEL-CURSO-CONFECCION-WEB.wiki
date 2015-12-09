@@ -2,4 +2,5 @@
 [GENERADOR DE CSS](http://www.cssmatic.com/)   
 [PALETA DE COLORES KULER](https://color.adobe.com/)  
 [TUTORIALES DE CSS, HTML Y JAVASCRIPT (ENGLISH)](http://www.w3schools.com/)  
-[WEB DE DISEÑO Y DESARROLLO](http://tympanus.net/codrops/)
+[WEB DE DISEÑO Y DESARROLLO](http://tympanus.net/codrops/)  
+[HERRAMIENTA PARA SABER TAMAÑO APLICATIVOS](https://chrome.google.com/webstore/search/sizes)
