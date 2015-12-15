@@ -3,5 +3,5 @@
 [PALETA DE COLORES KULER](https://color.adobe.com/)  
 [TUTORIALES DE CSS, HTML Y JAVASCRIPT (ENGLISH)](http://www.w3schools.com/)  
 [WEB DE DISEÑO Y DESARROLLO](http://tympanus.net/codrops/)  
-[HERRAMIENTA PARA SABER TAMAÑO APLICATIVOS](https://chrome.google.com/webstore/search/sizes)
-[BOOTSTRAP PARA SUBLIME TEXT](https://github.com/JasonMortonNZ/bs3-sublime-plugin)
+[HERRAMIENTA PARA SABER TAMAÑO APLICATIVOS](https://chrome.google.com/webstore/search/sizes)  
+[BOOTSTRAP PARA SUBLIME TEXT](https://github.com/JasonMortonNZ/bs3-sublime-plugin)  
